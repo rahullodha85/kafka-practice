@@ -1,0 +1,2 @@
+rootProject.name = 'kafka-practice'
+includeBuild '../kafka-producer-lib'
